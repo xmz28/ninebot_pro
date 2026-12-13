@@ -1,6 +1,6 @@
-<div align="center">
+![Ninebot Pro](docs/images/banner.webp)
 
-# Ninebot Pro
+<div align="center">
 
 **Bring your phone's content to compatible Ninebot, Tailing and Zeeho instrument displays.**
 
@@ -28,13 +28,7 @@ Android and iOS can send photos, videos and camera images to the instrument. And
 
 Changes, build numbers and package checksums are in the release notes linked above.
 
-## Screenshots
-
-These illustrations show iOS 1.0.1. Refer to the app for current layout and service addresses.
-
-| Home and content selection | CarPlay service | About and updates |
-| --- | --- | --- |
-| <img src="docs/screenshots/ios-home.png" alt="iOS home screen" width="260"> | <img src="docs/screenshots/ios-carplay.png" alt="CarPlay service configuration" width="260"> | <img src="docs/screenshots/ios-about.png" alt="About and updates" width="260"> |
+**Looking for navigation?** [CarWithin](https://github.com/xmz28/CarWithin) runs CarPlay on iPhone and CarLife on compatible Android phones. Use Ninebot Pro for photos, video, camera feeds or Android screen mirroring.
 
 ## Platform comparison
 
@@ -51,6 +45,16 @@ These illustrations show iOS 1.0.1. Refer to the app for current layout and serv
 Camera capture requires the foreground on both platforms. Android stops camera projection in the background; iOS pauses capture and retains the last frame. Background behavior for photos and video depends on platform settings and system state. Video audio plays on the phone.
 
 iOS CarPlay projection is experimental. The receiving app must expose an OXP `/oxp/v0` endpoint and H.264 video. The default service uses HTTP on port `9888`. The instrument displays video only.
+
+## Screenshots
+
+**Android** · Select the dashboard preset → Scan P2P → Connect → choose media, camera or screen mirroring.
+
+These illustrations show iOS 1.0.1. Refer to the app for current layout and service addresses.
+
+| Home and content selection | CarPlay service | About and updates |
+| --- | --- | --- |
+| <img src="docs/screenshots/ios-home.png" alt="iOS home screen" width="260"> | <img src="docs/screenshots/ios-carplay.png" alt="CarPlay service configuration" width="260"> | <img src="docs/screenshots/ios-about.png" alt="About and updates" width="260"> |
 
 ## Getting started
 
@@ -83,7 +87,10 @@ Use **About → Check for updates** to check manually or open version history. T
 
 The Ninebot 5-inch 848×480 preset was verified on a KZ110. Android Tailing 4.3-inch was tested with photos, video, camera and phone screen, including stop/restart, source changes and around five minutes of video. Other Tailing models and firmware need independent testing. Ninebot 7-inch remains a test feature.
 
-### Android instrument presets and transport
+<a id="android-instrument-presets-and-transport"></a>
+
+<details>
+<summary>Android instrument presets and transport</summary>
 
 | Instrument | Resolution | Codec and transport | Default frame rate | Default bitrate / quality |
 | --- | --- | --- | --- | --- |
@@ -104,7 +111,12 @@ Profiles are saved per instrument. **Fit** preserves the full picture, **Fill** 
 
 On both platforms, the Zeeho AE4 MAX2+ 6.2-inch preset uses 1024×480 H.264 over TCP at 25 FPS by default. Projection and wallpaper were verified on this model. Other Zeeho models and firmware need separate testing.
 
-### iOS instrument presets
+</details>
+
+<a id="ios-instrument-presets"></a>
+
+<details>
+<summary>iOS instrument presets</summary>
 
 | Instrument | Resolution | Codec and transport | Default frame rate |
 | --- | --- | --- | --- |
@@ -112,6 +124,8 @@ On both platforms, the Zeeho AE4 MAX2+ 6.2-inch preset uses 1024×480 H.264 over
 | Tailing 4.3-inch | 480×272 | JPEG / TCP | 20 FPS |
 
 iOS Tailing projection ran smoothly for around three minutes on one TL-DASH-V2, but low frame rates or pull timeouts still occur occasionally. Stopping and restarting the same source sometimes recovers it. Other Tailing models and iOS 16 hardware remain unverified. The old Ninebot 4.3-inch preset was removed.
+
+</details>
 
 ## Troubleshooting
 

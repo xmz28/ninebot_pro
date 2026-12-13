@@ -1,6 +1,6 @@
-<div align="center">
+![Ninebot Pro](docs/images/banner.webp)
 
-# Ninebot Pro
+<div align="center">
 
 **简体中文** · [English](README.en.md)
 
@@ -28,13 +28,7 @@ Android 和 iOS 都能把照片、视频和摄像头画面投到仪表上。Andr
 
 各版本的改动、构建号和安装包校验信息见下载表中的「发布说明」。
 
-## 界面预览
-
-以下为 iOS 1.0.1 的界面示意，新版布局和服务地址以 App 为准。
-
-| 首页与内容选择 | CarPlay 服务配置 | 关于与更新入口 |
-| --- | --- | --- |
-| <img src="docs/screenshots/ios-home.png" alt="iOS 首页：连接仪表与选择投屏内容" width="260"> | <img src="docs/screenshots/ios-carplay.png" alt="CarPlay 配置：服务地址与兼容接口说明" width="260"> | <img src="docs/screenshots/ios-about.png" alt="关于页：版本、使用说明与检查更新" width="260"> |
+**需要地图导航？** [CarWithin](https://github.com/xmz28/CarWithin) 支持 iPhone 本机 CarPlay 和兼容 Android 手机的本机 CarLife。要投照片、视频、摄像头或 Android 屏幕，请继续使用 Ninebot Pro。
 
 ## 平台差异
 
@@ -51,6 +45,16 @@ Android 和 iOS 都能把照片、视频和摄像头画面投到仪表上。Andr
 两端摄像头均需在前台使用：Android 离开前台后停止摄像头投屏；iOS 进入后台后暂停采集、保留最后画面。图片、视频等来源的后台运行取决于平台设置及系统状态。视频声音在手机播放。
 
 iOS 的 CarPlay 投屏为实验性功能，建议搭配 [CarWithin](https://github.com/xmz28/CarWithin) 使用。接收应用须提供 OXP `/oxp/v0` 接口和 H.264 视频流。默认服务地址使用 HTTP、端口 `9888`，仪表只显示画面。
+
+## 界面预览
+
+**Android 操作路径**　仪表配置 → 扫描 P2P → 连接自己的仪表 → 相册媒体、摄像头或手机屏幕。
+
+以下为 iOS 1.0.1 的界面示意，新版布局和服务地址以 App 为准。
+
+| 首页与内容选择 | CarPlay 服务配置 | 关于与更新入口 |
+| --- | --- | --- |
+| <img src="docs/screenshots/ios-home.png" alt="iOS 首页：连接仪表与选择投屏内容" width="260"> | <img src="docs/screenshots/ios-carplay.png" alt="CarPlay 配置：服务地址与兼容接口说明" width="260"> | <img src="docs/screenshots/ios-about.png" alt="关于页：版本、使用说明与检查更新" width="260"> |
 
 ## 开始使用
 
@@ -84,7 +88,10 @@ Android 首次打开会显示使用说明。之后可从「关于 → 使用说�
 
 九号 5 寸 848×480 预设已在 KZ110 仪表上验证。Android 台铃 4.3 寸已验证图片、视频、摄像头和手机屏幕，包含停止重启、来源切换及约五分钟视频连续播放。其他台铃型号和固件需独立验证；九号七寸为实验功能。Android 九号 4.3 寸预设暂时停用。
 
-### Android 仪表预设与传输原理
+<a id="android-仪表预设与传输原理"></a>
+
+<details>
+<summary>Android 仪表预设与传输原理</summary>
 
 | 仪表 | 分辨率 | 编码与传输 | 默认帧率 | 默认码率或画质 |
 | --- | --- | --- | --- | --- |
@@ -104,7 +111,12 @@ Android 首次打开会显示使用说明。之后可从「关于 → 使用说�
 
 配置按仪表保存。“完整”保留整幅画面，“裁满”裁掉超出部分，“拉伸”改变画面比例。用过旧七寸配置的用户，请重新选择七寸预设并保存，以启用 KCP。
 
-### iOS 仪表预设
+</details>
+
+<a id="ios-仪表预设"></a>
+
+<details>
+<summary>iOS 仪表预设</summary>
 
 | 仪表 | 默认分辨率 | 编码与传输 | 默认帧率 |
 | --- | --- | --- | --- |
@@ -115,6 +127,8 @@ Android 首次打开会显示使用说明。之后可从「关于 → 使用说�
 极核已在一台 AE4 MAX2+ 6.2 寸仪表上验证出画、投屏停止后重开及壁纸更换。其他极核型号和固件需独立验证。
 
 iOS 台铃预设已在一台 TL-DASH-V2 上连续流畅投屏约三分钟，仍偶发低帧或拉帧超时；停止后用同一来源重开有时可恢复。其他台铃型号待验证。iOS 16 实机运行待补测。九号 4.3 寸旧预设已移除。
+
+</details>
 
 ## 常见问题
 
